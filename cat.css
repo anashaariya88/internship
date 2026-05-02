@@ -1,0 +1,9 @@
+.head{border-radius: 100%;
+      background-color: rgb(203, 142, 9);
+      width:100px;
+      height:100px;
+}
+.body{border-radius: 100%;
+      background-color: rgb(203, 142, 9);
+      width:300px;
+      height:300px;}
